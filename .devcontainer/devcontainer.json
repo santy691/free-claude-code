@@ -1,0 +1,16 @@
+{
+  "name": "Free Claude Code",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "forwardPorts": [8082],
+  "portsAttributes": {
+    "8082": {
+      "label": "Free Claude Code",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "containerEnv": {
+    "HOST": "0.0.0.0",
+    "PORT": "8082"
+  }
+}
