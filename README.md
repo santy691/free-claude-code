@@ -474,6 +474,25 @@ Responses replies always stream. To stream Messages or Chat Completions replies,
 Run coding tasks from Discord or Telegram, and send voice notes. Configure them
 in **Admin UI → Messaging**, then click **Apply**.
 
+### GitHub Codespaces on iPhone
+
+1. Open [`santy691/free-claude-code`](https://github.com/santy691/free-claude-code)
+   in Safari and choose **Code → Codespaces → Create codespace on main**.
+2. Wait for the dev container setup to install Python 3.14.10 and the project
+   dependencies.
+3. In the Codespaces terminal, run:
+
+   ```bash
+   uv run fcc-server
+   ```
+
+4. Use the forwarded **8082** port for the Admin UI, or use Discord or Telegram
+   as described below. Keep the terminal session running while you use FCC.
+
+For the most reliable iPhone experience, keep the Codespaces tab open and use
+Discord or Telegram as the chat interface. Codespaces is intended for interactive
+coding and is not an always-on phone app.
+
 <details>
 <summary><strong>Discord bot</strong></summary>
 
